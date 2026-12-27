@@ -130,6 +130,7 @@
     line-height:1.35;
   }
   .sub{color:var(--ink-soft);font-size:18px;margin:0 0 18px;}
+  h2 + figure{margin-top:20px;}   /* 소제목이 없는 섹션의 간격 보정 */
   p{margin:0 0 14px;}
 
   /* 사진 · 영상 */
@@ -233,8 +234,6 @@
   <section>
     <span class="tag t-red">🥋 첫 번째</span>
     <h2>태권도 — 나는 검은띠예요!</h2>
-    <p class="sub">기합 소리는 우리 반에서 제일 클 자신 있어!</p>
-
     <figure>
       <img class="media portrait" src="media/taekwondo.jpg"
            alt="태권도 도복을 입고 검은띠를 맨 성하진이 웃으며 서 있는 모습" loading="lazy">
@@ -244,7 +243,6 @@
     <p>
       태권도는 내가 제일 오래 한 운동이야. 처음엔 하얀띠였는데
       하나씩 하나씩 띠 색깔이 바뀌더니 이제는 <strong>검은띠</strong>가 됐어.
-      발차기를 할 때 "얍!" 하고 소리를 지르면 속이 다 시원해져.
     </p>
     <ul class="points">
       <li>제일 자신 있는 건 <strong>돌려차기</strong></li>
